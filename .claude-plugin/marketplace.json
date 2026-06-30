@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "prism",
+  "owner": {
+    "name": "fbarscevicius"
+  },
+  "description": "Retrieval-grounded multi-perspective research for Claude Code.",
+  "plugins": [
+    {
+      "name": "prism",
+      "displayName": "Prism",
+      "source": "./",
+      "description": "Retrieval-grounded multi-perspective research. Rich intake, breadth-first source collection, opus digestion into a cited wiki, a briefing or full article, and an adversarial verification pass.",
+      "category": "productivity",
+      "license": "MIT",
+      "keywords": [
+        "research",
+        "retrieval",
+        "citations",
+        "multi-perspective",
+        "knowledge-curation",
+        "storm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "prism",
+  "displayName": "Prism",
+  "version": "0.1.0",
+  "description": "Retrieval-grounded multi-perspective research for Claude Code. Discovers topic-specific perspectives, collects sources breadth-first in parallel, digests them into a cited wiki, writes a briefing or full article, then verifies every load-bearing claim against its source.",
+  "author": {
+    "name": "fbarscevicius"
+  },
+  "homepage": "https://github.com/fbarscevicius/prism",
+  "repository": "https://github.com/fbarscevicius/prism",
+  "keywords": [
+    "research",
+    "retrieval",
+    "citations",
+    "multi-perspective",
+    "knowledge-curation",
+    "storm"
+  ],
+  "license": "MIT"
+}
